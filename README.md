@@ -65,6 +65,19 @@ As an additional exercise, I forked the `snyk-labs/java-goof` training project a
 
 This comparison helped illustrate how vulnerability results depend on **the scanned manifest, dependency resolution, repository context, and the point in time of the scan**.
 
+## Visual Evidence and Screenshots
+
+The [full technical report (PDF)](https://github.com/user-attachments/files/36268276/Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf) includes captured terminal output, dependency changes, and Snyk dashboard views. The key evidence is organized below:
+
+| Evidence | What it demonstrates | View in report |
+| --- | --- | --- |
+| **1. Initial CLI scan** | The baseline scan identified **140 vulnerabilities**, including 6 Critical and 61 High. | [Initial scan · page 5](https://github.com/user-attachments/files/36268276/Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf#page=5) |
+| **2. Dependency update** | The targeted update of `humanize-ms` from **1.0.1** to **1.2.1**. | [Remediation evidence · page 6](https://github.com/user-attachments/files/36268276/Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf#page=6) |
+| **3. Post-fix validation** | A second scan documented **129 remaining vulnerabilities**, a reduction of 11. | [Before and after · page 7](https://github.com/user-attachments/files/36268276/Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf#page=7) |
+| **4. GitHub-integrated scan** | Snyk discovered additional Maven manifests beyond the root CLI scan. | [Extra credit evidence · page 8](https://github.com/user-attachments/files/36268276/Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf#page=8) |
+
+*The linked report contains the original screenshots. Individual images can be displayed directly here once uploaded to an `assets/` folder in this repository.*
+
 ## Key Takeaways
 
 - Security remediation should be **measured and verified**, not assumed after a dependency change.
