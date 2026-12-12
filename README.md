@@ -40,7 +40,8 @@ Successfully reduced identified vulnerabilities by 7.86% through controlled depe
 
 ## Project Documentation
 
-[View Full Technical Project Report](./Snyk_Application_Security_Report.pdf)
+[View Full Technical Project Report](./[Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf](https://github.com/user-attachments/files/36268276/Snyk_Support_Engineer_Take_Home_Activity_FINAL1.pdf)
+
 
 ## Author
 
